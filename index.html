@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pure Farm Milk Delivery in Hyderabad</title>
+  <script src="https://tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="#" id="nav-brand" class="text-2xl font-bold text-emerald-800">Deccan Pure Dairy</a>
+      <nav class="hidden md:flex space-x-8 text-sm font-medium text-stone-600">
+        <a href="#why-us" class="hover:text-emerald-700">Why Us</a>
+        <a href="#products" class="hover:text-emerald-700">Products</a>
+        <a href="#areas" class="hover:text-emerald-700">Hyderabad Areas</a>
+        <a href="#sample" class="hover:text-emerald-700">Free Sample</a>
+      </nav>
+      <a href="#sample" class="bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition">
+        Book Free Trial
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-emerald-50 via-white to-amber-50/40 py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-bold uppercase px-3 py-1 rounded-full mb-4">
+          Delivered Before 7:00 AM Across Hyderabad
+        </span>
+        <h1 id="hero-title" class="text-4xl md:text-5xl font-extrabold text-stone-900 leading-tight mb-5">
+          100% Pure, Farm-Fresh Milk Delivered Straight to Your Doorstep.
+        </h1>
+        <p id="hero-subtitle" class="text-lg text-stone-600 mb-8 leading-relaxed">
+          Milked at dawn from healthy grass-fed cows and buffaloes around Hyderabad. Zero preservatives, zero water, and chilled within 30 minutes.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#sample" class="bg-emerald-700 hover:bg-emerald-800 text-white font-semibold px-7 py-3.5 rounded-xl shadow-sm transition">
+            Claim 1L Free Sample
+          </a>
+          <a href="#products" class="bg-white hover:bg-stone-100 text-stone-800 border border-stone-300 font-semibold px-7 py-3.5 rounded-xl transition">
+            View Milk & Prices
+          </a>
+        </div>
+      </div>
+      <div>
+        <img id="hero-image" src="https://unsplash.com" alt="Fresh Farm Milk" class="rounded-3xl shadow-xl w-full h-[380px] object-cover bg-emerald-100 border-4 border-white" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Purity Highlights -->
+  <section id="why-us" class="py-16 bg-white border-y border-stone-200">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h2 class="text-3xl font-bold text-stone-900 mb-3">Why Hyderabad Families Trust Our Milk</h2>
+        <p class="text-stone-600">We skip middlemen and cold-storage warehouses to bring unadulterated milk directly from local farms.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-6 rounded-2xl bg-stone-50 border border-stone-100">
+          <div class="text-2xl mb-3">🧪</div>
+          <h3 class="text-lg font-bold mb-2">26+ Daily Quality Tests</h3>
+          <p class="text-sm text-stone-600">Tested daily for fat, SNF, and zero adulteration, antibiotics, or preservatives.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-stone-50 border border-stone-100">
+          <div class="text-2xl mb-3">❄️</div>
+          <h3 class="text-lg font-bold mb-2">Chilled at 4°C Immediately</h3>
+          <p class="text-sm text-stone-600">Rapid bulk-milk chilling preserves natural sweetness and nutrients without boiling.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-stone-50 border border-stone-100">
+          <div class="text-2xl mb-3">📱</div>
+          <h3 class="text-lg font-bold mb-2">Pause Anytime on WhatsApp</h3>
+          <p class="text-sm text-stone-600">Going on vacation? Message us before 9 PM to pause tomorrow's delivery instantly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h2 class="text-3xl font-bold text-stone-900 mb-3">Our Fresh Dairy Products</h2>
+        <p class="text-stone-600">Subscribe daily, alternate days, or order on demand.</p>
+      </div>
+      <div id="products-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+    </div>
+  </section>
+
+  <!-- Delivery Areas -->
+  <section id="areas" class="py-16 bg-emerald-900 text-white text-center">
+    <div class="max-w-5xl mx-auto px-4">
+      <h2 class="text-3xl font-bold mb-4">Morning Delivery Across Hyderabad</h2>
+      <p class="text-emerald-100 mb-8 max-w-xl mx-auto">Delivering between 5:30 AM and 7:30 AM to gated communities and apartments in:</p>
+      <div id="areas-list" class="flex flex-wrap justify-center gap-3 mb-6"></div>
+      <p class="text-sm text-emerald-200">Don't see your colony? Request delivery below—we expand to new apartments every week!</p>
+    </div>
+  </section>
+
+  <!-- Order / Free Trial Form -->
+  <section id="sample" class="py-16 bg-white">
+    <div class="max-w-xl mx-auto px-4">
+      <div class="bg-stone-50 border border-stone-200 rounded-3xl p-8 shadow-sm">
+        <h2 class="text-2xl font-bold text-stone-900 mb-2">Book Your Free Trial Sample</h2>
+        <p class="text-sm text-stone-600 mb-6">Taste the purity first. Fill in your details to schedule your morning sample via WhatsApp.</p>
+        <form id="order-form" class="space-y-4">
+          <input type="text" id="cust-name" required placeholder="Your Full Name" class="w-full px-4 py-2.5 rounded-xl border border-stone-300 bg-white focus:outline-none focus:border-emerald-600" />
+          <input type="text" id="cust-area" required placeholder="Apartment / Locality in Hyderabad (e.g. Kondapur)" class="w-full px-4 py-2.5 rounded-xl border border-stone-300 bg-white focus:outline-none focus:border-emerald-600" />
+          <div class="grid grid-cols-2 gap-4">
+            <select id="cust-product" class="w-full px-4 py-2.5 rounded-xl border border-stone-300 bg-white focus:outline-none focus:border-emerald-600">
+              <option value="Pure Buffalo Milk (1L)">Pure Buffalo Milk</option>
+              <option value="A2 Desi Cow Milk (1L)">A2 Desi Cow Milk</option>
+              <option value="Farm Cow Milk (1L)">Farm Cow Milk</option>
+            </select>
+            <select id="cust-plan" class="w-full px-4 py-2.5 rounded-xl border border-stone-300 bg-white focus:outline-none focus:border-emerald-600">
+              <option value="1-Day Free Trial">1-Day Free Trial</option>
+              <option value="Daily Subscription">Daily Subscription</option>
+              <option value="Alternate Days">Alternate Days</option>
+            </select>
+          </div>
+          <button type="submit" class="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-bold py-3.5 rounded-xl transition shadow-sm">
+            Confirm on WhatsApp →
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-stone-900 text-stone-400 py-8 text-center text-sm">
+    <p id="footer-brand" class="text-white font-semibold mb-1">Deccan Pure Dairy — Hyderabad</p>
+    <p>Farm-fresh A2 Cow Milk, Buffalo Milk, Curd & Bilona Ghee delivered daily.</p>
+  </footer>
+
+  <script>
+    let businessWhatsapp = '919876543210';
+    const fallbackImg = 'https://unsplash.com';
+
+    function renderSite(data) {
+      if (!data) return;
+      if (data.brandName) {
+        document.getElementById('nav-brand').textContent = data.brandName;
+        document.getElementById('footer-brand').textContent = `${data.brandName} — Hyderabad`;
+        document.title = `${data.brandName} | Pure Milk Delivery in Hyderabad`;
+      }
+      if (data.whatsappNumber) businessWhatsapp = data.whatsappNumber;
+      if (data.heroTitle) document.getElementById('hero-title').textContent = data.heroTitle;
+      if (data.heroSubtitle) document.getElementById('hero-subtitle').textContent = data.heroSubtitle;
+      if (data.heroImage) {
+        document.getElementById('hero-image').src = data.heroImage.replace(/^\//, '');
+      }
+
+      if (data.products?.length) {
+        document.getElementById('products-grid').innerHTML = data.products.map(item => {
+          const imgSrc = item.image ? item.image.replace(/^\//, '') : fallbackImg;
+          return `
+            <div class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm flex flex-col justify-between">
+              <div>
+                <img src="${imgSrc}" alt="${item.name}" class="w-full h-48 object-cover bg-stone-100" />
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-lg font-bold text-stone-900">${item.name}</h3>
+                    <span class="bg-emerald-50 text-emerald-800 font-bold px-3 py-1 rounded-lg text-sm">₹${item.price}</span>
+                  </div>
+                  <p class="text-xs font-semibold text-stone-500 uppercase mb-2">${item.quantity}</p>
+                  <p class="text-sm text-stone-600">${item.description || ''}</p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <button onclick="orderProduct('${item.name} (${item.quantity})')" class="w-full py-2.5 rounded-xl border border-emerald-700 text-emerald-700 hover:bg-emerald-700 hover:text-white font-semibold text-sm transition">
+                  Subscribe on WhatsApp
+                </button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      if (data.deliveryAreas?.length) {
+        document.getElementById('areas-list').innerHTML = data.deliveryAreas.map(area => `
+          <span class="bg-emerald-800/80 border border-emerald-700 px-4 py-1.5 rounded-full text-sm">📍 ${area}</span>
+        `).join('');
+      }
+    }
+
+    fetch(`./content.json?v=${Date.now()}`)
+      .then(res => res.json())
+      .then(data => renderSite(data))
+      .catch(err => console.error('Could not load content.json:', err));
+
+    function orderProduct(productName) {
+      const msg = encodeURIComponent(`Hi! I want to subscribe to *${productName}* in Hyderabad.`);
+      window.open(`https://wa.me{businessWhatsapp}?text=${msg}`, '_blank');
+    }
+
+    document.getElementById('order-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('cust-name').value;
+      const area = document.getElementById('cust-area').value;
+      const product = document.getElementById('cust-product').value;
+      const plan = document.getElementById('cust-plan').value;
+      const msg = encodeURIComponent(`Hi! I want to book milk delivery:\n• Name: ${name}\n• Area: ${area}\n• Product: ${product}\n• Plan: ${plan}`);
+      window.open(`https://wa.me{businessWhatsapp}?text=${msg}`, '_blank');
+    });
+  </script>
+</body>
+</html>

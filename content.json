@@ -1,30 +1,26 @@
 {
   "brandName": "Deccan Pure Dairy",
-  "whatsappNumber": "919876543210",
+  "whatsappNumber": "91",
   "heroTitle": "100% Pure, Farm-Fresh Milk Delivered Straight to Your Doorstep.",
   "heroSubtitle": "Milked at dawn from healthy grass-fed cows and buffaloes around Hyderabad. Zero preservatives, zero water, and chilled within 30 minutes of milking.",
-  "heroImage": "",
   "products": [
     {
       "name": "Rich Farm Buffalo Milk",
       "quantity": "1 Litre",
       "price": 85,
-      "description": "Thick, creamy, high-fat milk ideal for filter coffee, tea, and thick homemade curd.",
-      "image": ""
+      "description": "Thick, creamy, high-fat milk ideal for filter coffee, tea, and thick homemade curd."
     },
     {
       "name": "A2 Desi Gir Cow Milk",
       "quantity": "1 Litre",
       "price": 95,
-      "description": "Easy-to-digest A2 beta-casein protein milk from free-grazing indigenous cows.",
-      "image": ""
+      "description": "Easy-to-digest A2 beta-casein protein milk from free-grazing indigenous cows."
     },
     {
       "name": "Traditional Matka Curd",
       "quantity": "500 Grams",
       "price": 55,
-      "description": "Thick, probiotic-rich curd set naturally without artificial thickeners.",
-      "image": ""
+      "description": "Thick, probiotic-rich curd set naturally without artificial thickeners."
     }
   ],
   "deliveryAreas": [

@@ -1,0 +1,49 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: site
+    label: Milk Website Content
+    type: file
+    path: content.json
+    fields:
+      - name: brandName
+        label: Brand Name
+        type: string
+      - name: whatsappNumber
+        label: WhatsApp Number (with 91, e.g. 919876543210)
+        type: string
+      - name: heroTitle
+        label: Main Hero Heading
+        type: string
+      - name: heroSubtitle
+        label: Hero Subtitle
+        type: text
+      - name: heroImage
+        label: Hero Banner Image
+        type: image
+      - name: products
+        label: Milk & Dairy Products
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Product Name
+            type: string
+          - name: quantity
+            label: Pack Size (e.g. 1 Litre)
+            type: string
+          - name: price
+            label: Price in ₹
+            type: number
+          - name: description
+            label: Short Description
+            type: string
+          - name: image
+            label: Product Photo
+            type: image
+      - name: deliveryAreas
+        label: Hyderabad Delivery Areas
+        type: string
+        list: true
